@@ -3,6 +3,8 @@
 Projeto da disciplina **Desenvolvimento de Aplicações de IA** do MBA de Engenharia de Software com IA da [Full Cycle](https://fullcycle.com.br).
 
 Este é um projeto greenfield desenvolvido para demonstrar como construir uma aplicação do zero utilizando IA de forma adequada no processo de desenvolvimento.
+- Repo: https://github.com/devfullcycle/mba-ia-greenfield-project
+- Class: Desemvolvimento de Sotware e Aplicacoes com IA - https://plataforma.fullcycle.com.br/courses/a091b0fe-a5c6-4287-a3d3-1ec61defcfd3/413/224/283/conteudos
 
 ## Professor
 
